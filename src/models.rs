@@ -7,7 +7,9 @@ pub struct User {
     pub id: Uuid,
     pub email: String,
     pub display_name: String,
+    #[serde(with = "time::serde::iso8601")]
     pub created_at: OffsetDateTime,
+    #[serde(with = "time::serde::iso8601")]
     pub updated_at: OffsetDateTime,
 }
 
@@ -28,6 +30,7 @@ pub struct LoginRequest {
 pub struct LoginResponse {
     pub token: String,
     pub user: User,
+    #[serde(with = "time::serde::iso8601")]
     pub expires_at: OffsetDateTime,
 }
 

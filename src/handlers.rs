@@ -3,7 +3,6 @@ use crate::models::*;
 use crate::db::*;
 use crate::jwt::*;
 use crate::error::*;
-use crate::config::Config;
 use crate::AppState;
 use uuid::Uuid;
 use bcrypt;
